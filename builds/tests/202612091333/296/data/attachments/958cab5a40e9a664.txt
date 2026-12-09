@@ -1,0 +1,20 @@
+❌ Ошибка в тесте: Message: 
+Stacktrace:
+#0 0x59fe1953623a <unknown>
+#1 0x59fe195d83c5 <unknown>
+#2 0x59fe196232e1 <unknown>
+#3 0x59fe196234e1 <unknown>
+#4 0x59fe19665c14 <unknown>
+#5 0x59fe19662e73 <unknown>
+#6 0x59fe19616854 <unknown>
+#7 0x59fe196178f1 <unknown>
+#8 0x59fe190d0749 <unknown>
+#9 0x59fe190cfaf0 <unknown>
+#10 0x59fe19a589fa <unknown>
+#11 0x59fe192f91ae <unknown>
+#12 0x59fe1942e6f1 <unknown>
+#13 0x59fe1942e648 <unknown>
+#14 0x59fe19a70ec9 <unknown>
+#15 0x59fe19a76117 <unknown>
+#16 0x746662fffdba <unknown>
+#17 0x74666309358c <unknown>
